@@ -1,135 +1,85 @@
-<div align="center">
+# Hey there, I'm Anjali Shukla 👋
 
-<h1>Hi, I'm Anjali Shukla 👋</h1>
+### ☁️ Cloud & DevOps Engineer | 2× AWS Certified | AI Automation
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=58A6FF&center=true&vCenter=true&width=500&lines=DevOps+%26+Cloud+Engineer;Automation+%7C+CI%2FCD+%7C+Kubernetes;Building+Practical+DevOps+Systems" />
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/anjalishukla2609/)
+![AWS](https://img.shields.io/badge/AWS-2x%20Certified-FF9900?style=for-the-badge)
 
-<br/><br/>
+## 🚀 About Me
 
-<p align="center">
-I am a <b>DevOps-focused Cloud Engineer</b> building automation-first systems.
-I work at the intersection of <b>infrastructure, reliability, and AI-assisted operations</b>.
-</p>
+I'm a Cloud & DevOps Engineer and final-year M.Sc. Computer Science student interested in how applications are designed, deployed, scaled and operated on the cloud.
 
-</div>
+I build hands-on cloud architectures, automate software delivery and explore AI-assisted engineering solutions. My long-term goal is to become a Cloud Solutions Architect.
 
-<hr/>
+- ☁️ AWS infrastructure, networking and cloud architecture
+- ⚙️ Containerized applications and delivery automation
+- 🤖 AI-assisted DevOps and intelligent automation
+- 🔍 Infrastructure troubleshooting and reliability
 
-<h3>🚀 What I Do</h3>
+## 🛠️ Technical Stack
 
-<ul>
-  <li>Design and build <b>DevOps automation tools</b> (APIs, agents, internal utilities)</li>
-  <li>Create <b>CI/CD pipelines</b> with Docker, Jenkins, and GitHub Actions</li>
-  <li>Deploy containerized workloads on <b>Kubernetes & AWS</b></li>
-  <li>Experiment with <b>AI-powered DevOps agents</b> for logs, monitoring, and ops tasks</li>
-</ul>
+### Cloud & Infrastructure
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 
-<hr/>
+### Automation & Development
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
 
-<h3>🛠 Tech Stack</h3>
+**Currently deepening:** Terraform · Kubernetes · Jenkins · Prometheus · Grafana
 
-<table>
-<tr>
-<td width="33%" valign="top">
+## 🧪 Featured Engineering Projects
 
-<b>Languages & Scripting</b><br/>
-Python · Bash · JavaScript
+### NEXUS — Intelligent CI/CD Governance
 
-</td>
-<td width="33%" valign="top">
+A governance layer for AI-assisted self-healing pipelines, separating safe automated fixes from changes that require human approval.
 
-<b>DevOps & Cloud</b><br/>
-Linux · Docker · Kubernetes · AWS · Terraform · Jenkins
+- GitHub/GitLab integration and failure analysis
+- Policy-driven risk classification and remediation
+- Review queue for high-risk changes
+- Dockerized and deployed on AWS EC2
 
-</td>
-<td width="33%" valign="top">
+**Stack:** AWS · Docker · React · Node.js · GitHub MCP · LLMs
 
-<b>Observability & Security</b><br/>
-Prometheus · Grafana · Log Analysis · Encryption Basics
+[Source Code](https://github.com/httpfacts/Nexus-Governance-CI-Pipeline) | [Research Paper](https://jetir.org/viewpaperforall.php?paper=JETIR2609182)
 
-</td>
-</tr>
-</table>
+### DevOps Utilities API
 
-<hr/>
+A Python-based infrastructure utility API focused on resource management, metrics and log analysis.
 
-<h3>📌 Featured Projects</h3>
+[Source Code](https://github.com/httpfacts/DevOps_utilities_API)
 
-<table>
-<tr>
-<td width="50%" valign="top">
+### AI Log Analysis Agent
 
-<b>🔧 DevOps Utilities API</b><br/>
-A modular API providing common DevOps automation utilities:
-<ul>
-  <li>System & service health checks</li>
-  <li>Log inspection endpoints</li>
-  <li>Automation-ready architecture</li>
-</ul>
-Tech: Python, REST, Linux
+An AI-assisted log analysis prototype built using Strands Agents and Ollama.
 
-</td>
+[Source Code](https://github.com/httpfacts/Log_Analysis_Agent)
 
-<td width="50%" valign="top">
+## ☁️ Cloud Architecture Labs
 
-<b>🤖 Log Analysis Agent</b><br/>
-An AI-assisted agent for analyzing application and system logs:
-<ul>
-  <li>Error pattern detection</li>
-  <li>Structured log parsing</li>
-  <li>Foundations for AIOps workflows</li>
-</ul>
-Tech: Python, NLP concepts
+Hands-on AWS implementations covering:
+- VPC networking, subnets, security groups and IAM
+- EC2, S3, load balancing and Auto Scaling
+- RDS, VPC peering, Transit Gateway and Site-to-Site VPN
 
-</td>
-</tr>
+## 🏅 Certifications
 
-<tr>
-<td width="50%" valign="top">
+- AWS Certified Cloud Practitioner (CLF-C02)
+- AWS Certified AI Practitioner (AIF-C01)
 
-<b>🔐 Secure Chat Messaging</b><br/>
-A JavaScript-based secure messaging prototype demonstrating:
-<ul>
-  <li>Basic encryption concepts</li>
-  <li>Client-side security handling</li>
-</ul>
+## 🔬 Research & Publications
 
-</td>
+**NEXUS: A Policy-Driven Governance Layer for Authority Transfer in Self-Healing CI/CD Pipelines** — JETIR, September 2026.
 
-<td width="50%" valign="top">
+[Read the published paper](https://jetir.org/viewpaperforall.php?paper=JETIR2609182)
 
-<b>🌐 Network Security – AES</b><br/>
-A hands-on project exploring AES encryption in network communication scenarios.
+## 📍 Connect With Me
 
-</td>
-</tr>
-</table>
+Mumbai, India | Open to Cloud & DevOps opportunities
 
-<hr/>
+[LinkedIn](https://www.linkedin.com/in/anjalishukla2609/)
 
-<h3>📚 Currently Working On</h3>
-
-<ul>
-  <li>AI-powered DevOps agents (log triage, incident hints)</li>
-  <li>AWS deployments with IaC & GitOps workflows</li>
-  <li>Production-style CI/CD pipelines</li>
-</ul>
-
-<hr/>
-
-<h3>🌐 Connect</h3>
-
-<p align="center">
-<a href="https://www.linkedin.com/in/anjalishukla2609/">
-  <img src="https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-<a href="mailto:shuklaanjali059@gmail.com">
-  <img src="https://img.shields.io/badge/EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-</p>
-
-<hr/>
-
-<p align="center">
-<i>“Automation is not optional. Reliability is engineered.”</i>
-</p>
+> Build. Automate. Understand. Improve.
